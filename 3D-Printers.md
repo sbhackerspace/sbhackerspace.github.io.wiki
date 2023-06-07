@@ -4,7 +4,6 @@ The Hackerspace has several 3D printers:
 * Mendel Max 2 - unknown operational state
 * Ultimaker 2 - Up and running
 * Peopoly Moai - Up and running
-* ZCorp Zprinter 310 - Tested, needs binder
 
 ## Ultimaker 2
 The Ultimaker 2 uses 1.75mm filament. It can be accessed at ultimaker.internal.sbhackerspace.com and runs octoprint to handle slicing and printing. Octoprint requires a log in using your SBHX credentials. 
