@@ -47,10 +47,10 @@ We are currently unable to provide training for the Haas as it is a complex to u
 
 ## Brideport Mill
 
-[Complete the Bridgeport Course] (https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd) to access the Bridgeport milling machine.
+[Complete the Bridgeport Course](https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd) to access the Bridgeport milling machine.
 
 ## Lathe
-[Lathe Safety Video] (https://www.youtube.com/watch?v=0X1nZwOZH6M) && [Lathe Fundamentals Video Series](https://www.youtube.com/playlist?list=PLY67-4BrEae9Ad91LPRIhcLJM9fO-HJyN) to gain access to the lathe.
+[Lathe Safety Video](https://www.youtube.com/watch?v=0X1nZwOZH6M) && [Lathe Fundamentals Video Series](https://www.youtube.com/playlist?list=PLY67-4BrEae9Ad91LPRIhcLJM9fO-HJyN) to gain access to the lathe.
 
 # Info
-*Some of these videos/courses are made by other hackerspaces/makerspaces so the infomation regarding maps and specifics to the space are not applicable.
+*Some of these videos/courses are made by other hackerspaces/makerspaces so the information regarding maps and specifics to the space are not applicable.
