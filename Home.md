@@ -12,7 +12,7 @@ It is of the utmost importance that users obey the mandatory [Personal Protectiv
 Every MakerSpace user (defined as anyone who touches any tool or piece of equipment) must complete the Basic Training. This includes signing the Waiver Form (hard copies available from any Fab Tech), reading & signing any and all documents sent as part of the sign up process.   Completion of Basic Training allows entry and access to hand tools in the MakerSpace.
 
 ## 3D Printer Training
-Complete the [3d Printing Crash Course](https://www.youtube.com/watch?v=OomRF6pKh2k) and the [Octoprint demo video](https://www.youtube.com/watch?v=squjM1Lvf0k) and login to [i3-pla.sbahckerspace.com](i3-pla.sbahckerspace.com) or [i3-petg.sbhackerspace.com](i3-petg.sbhackerspace.com) to use the 3d printers
+Complete the [3d Printing Crash Course](https://www.youtube.com/watch?v=OomRF6pKh2k)* and the [Octoprint demo video](https://www.youtube.com/watch?v=squjM1Lvf0k)* and login to [i3-pla.sbahckerspace.com](i3-pla.sbahckerspace.com) or [i3-petg.sbhackerspace.com](i3-petg.sbhackerspace.com) to use the 3d printers
 
 
 ## Laser Cutter Training
@@ -33,13 +33,13 @@ To use the laser a SBHX Board member must administer the laser training course a
 ## Wood Training
 [Complete Wood Working 1 Training Course](https://makerspace.tulane.edu/index.php/Wood-1_Training)* to get access to the basic wood working machines including the drill press and band saws, spindle sander, jigsaw, dust collection systems and the combination belt/disk sander.
 
-[Complete Wood Working 2 Training Course](https://makerspace.tulane.edu/index.php/Wood-2_Training) to get access to more advanced wood working tools including the table saw, the radial arm saw, and the miter (chop) saw.
+[Complete Wood Working 2 Training Course](https://makerspace.tulane.edu/index.php/Wood-2_Training)* to get access to more advanced wood working tools including the table saw, the radial arm saw, and the miter (chop) saw.
 
 ## CNC Training 
 
 ### Carvey
 
-[Carvey Training Course](https://www.youtube.com/watch?v=WRHX3ds_2uE) complete this course to gain access to the carvey CNC.
+[Carvey Training Course](https://www.youtube.com/watch?v=WRHX3ds_2uE)* complete this course to gain access to the carvey CNC.
 
 ### HAAS V3
 
@@ -47,10 +47,10 @@ We are currently unable to provide training for the Haas as it is a complex to u
 
 ## Brideport Mill
 
-[Complete the Bridgeport Course](https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd) to access the Bridgeport milling machine.
+[Complete the Bridgeport Course](https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd)* to access the Bridgeport milling machine.
 
 ## Lathe
-[Lathe Safety Video](https://www.youtube.com/watch?v=0X1nZwOZH6M) && [Lathe Fundamentals Video Series](https://www.youtube.com/playlist?list=PLY67-4BrEae9Ad91LPRIhcLJM9fO-HJyN) to gain access to the lathe.
+[Lathe Safety Video](https://www.youtube.com/watch?v=0X1nZwOZH6M)* && [Lathe Fundamentals Video Series](https://www.youtube.com/playlist?list=PLY67-4BrEae9Ad91LPRIhcLJM9fO-HJyN)* to gain access to the lathe.
 
 # Info
 *Some of these videos/courses are made by other hackerspaces/makerspaces so the information regarding maps and specifics to the space are not applicable.
