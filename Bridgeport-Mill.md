@@ -2,4 +2,4 @@ A Bridgeport mill is a standard manual knee-type vertical milling machine. SBHX 
 
 # Training 
 
-[Complete the Bridgeport Course](https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd)* to access the Bridgeport milling machine.
+[Complete the Bridgeport Course](https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd) to access the Bridgeport milling machine.
