@@ -31,9 +31,9 @@ To use the laser a SBHX Board member must administer the laser training course a
 [Complete Metalwork 2 Training Course](https://makerspace.tulane.edu/index.php/Metal-2_Training)* to use access to the machines geared for harder metals like steel, plus the precision drill press, abrasive cut-off wheel, bench grinder, angle grinder, portable drill, and reciprocating saw.
 
 ## Wood Training
-[Complete Wood Working 1 Training Course] (https://makerspace.tulane.edu/index.php/Wood-1_Training)* to get access to the basic wood working machines including the drill press and band saws, spindle sander, jigsaw, dust collection systems and the combination belt/disk sander.
+[Complete Wood Working 1 Training Course](https://makerspace.tulane.edu/index.php/Wood-1_Training)* to get access to the basic wood working machines including the drill press and band saws, spindle sander, jigsaw, dust collection systems and the combination belt/disk sander.
 
-[Complete Wood Working 1 Training Course] (https://makerspace.tulane.edu/index.php/Wood-2_Training) to get access to more advanced wood working tools including the table saw, the radial arm saw, and the miter (chop) saw.
+[Complete Wood Working 1 Training Course](https://makerspace.tulane.edu/index.php/Wood-2_Training) to get access to more advanced wood working tools including the table saw, the radial arm saw, and the miter (chop) saw.
 
 ## CNC Training 
 
