@@ -45,3 +45,8 @@ To use the laser a SBHX Board member must administer the laser training course a
 
 We are currently unable to provide training for the Haas as it is a complex to use and extremely expensive machine. We are able to cut parts for you on it so please post on the `#cnc-tools` channel of slack for question on using the Haas
 
+## Brideport Mill
+
+[Complete the Bridgeport Course] (https://www.youtube.com/playlist?list=PLLUDFb_AbKgi23OrHFAqAnyiaxKsMbuUd) to access the Bridgeport milling machine.
+
+*Some of these videos/courses are made by other hackerspaces/makerspaces so the infomation regarding maps and specifics to the space are not applicable.
