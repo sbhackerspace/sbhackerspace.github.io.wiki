@@ -99,6 +99,29 @@ Week 3: Building the Line-Following Robot - Part 1
 Week 4: Building the Line-Following Robot - Part 2
 Week 5: Finalizing and Troubleshooting the Robot
 
+## Technician Level Amateur Radio Licensing Class
+
+Course Description:
+This course provides an introduction to amateur radio communication and prepares students for the FCC Technician Class License exam. By the end of the course, students should have a good understanding of amateur radio regulations, operating procedures, basic electronics, and radio wave propagation, along with hands-on practice with amateur radio equipment.
+
+Course Objectives:
+
+Understand the basics of radio communication and amateur radio regulations.
+Learn the operation of amateur radio equipment, including transmitters, receivers, and antennas.
+Understand basic electronics and radio wave propagation as it pertains to amateur radio.
+Prepare for the FCC Technician Class License exam.
+Textbook(s):
+
+"The ARRL Ham Radio License Manual" by American Radio Relay League
+Course Schedule:
+
+Week 1: Introduction to Amateur Radio / Overview of FCC Regulations
+Week 2: Operating Procedures / Radio Wave Propagation
+Week 3: Amateur Radio Equipment / Basic Electronics
+Week 4: Antennas and Feed Lines / Communicating with Other Hams
+Week 5: FCC License Exam Preparation
+Week 6: FCC License Exam Review and Exam
+
 ###Class liability form:
 Course Title: [Course Title]
 
