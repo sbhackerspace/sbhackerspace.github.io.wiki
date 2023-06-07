@@ -98,3 +98,28 @@ Week 2: Understanding Servo Motors / Sensor Integration
 Week 3: Building the Line-Following Robot - Part 1
 Week 4: Building the Line-Following Robot - Part 2
 Week 5: Finalizing and Troubleshooting the Robot
+
+###Class liability form:
+Course Title: [Course Title]
+
+Activity Liability Waiver and Release Form
+
+I, the undersigned participant (if 18 or older) or parent/guardian of the minor participant, acknowledge and understand that participation in [Course Title] involves certain inherent risks. These may include, but are not limited to, physical injury, mental injury, emotional distress, trauma, death, contact with other participants, instructors, or equipment, and the effects of weather including high heat and/or humidity.
+
+I hereby agree to assume all risks related to the activity, whether listed above or not, inherent or not, whether or not they are known or unknown to me at the time of signing this waiver form. I hereby release and discharge Santa Barbara Hackerspace, Inc, their agents, representatives, employees, and any third parties acting on their behalf from any and all claims arising out of my participation in the [Course Title].
+
+I understand that this release and discharge of liability includes any claims based on the negligence, action, or inaction of the above parties and covers bodily injury, property damage, and loss by theft or otherwise, whether the participant's participation is supervised or unsupervised.
+
+I represent that the participant is physically, mentally, and emotionally fit to participate in the [Course Title] and I agree to stop and seek medical attention if I observe any signs of distress or injury.
+
+In the event of a medical emergency, I authorize [Name of the Organization or Individual] to seek medical treatment on my behalf or that of the minor participant, from any licensed physician, hospital, or medical clinic.
+
+By signing this waiver, I represent that I am the parent or legal guardian of the minor participant, and I consent to his/her participation in the [Course Title].
+
+Printed Name of Participant: _________________________________________
+Signature of Participant (If 18 or Older): ______________________________
+Date: ____________________________________
+
+Printed Name of Parent/Guardian: ______________________________________
+Signature of Parent/Guardian: _________________________________________
+Date: ____________________________________
