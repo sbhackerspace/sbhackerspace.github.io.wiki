@@ -39,7 +39,7 @@ To use the laser a SBHX Board member must administer the laser training course a
 
 ### Carvey
 
-[Carvey Training Course] complete this course to gain access to the carvey CNC.
+[Carvey Training Course](https://www.youtube.com/watch?v=WRHX3ds_2uE) complete this course to gain access to the carvey CNC.
 
 ### HAAS V3
 
