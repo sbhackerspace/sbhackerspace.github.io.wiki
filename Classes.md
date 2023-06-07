@@ -66,9 +66,35 @@ Software Required:
 Course Schedule:
 Classes will be held once a week and will run for 1.5 to 2 hours. Loaner laptops are available for use during the class.
 
-Week 1:* Introduction to Python and Set Up and Basic Python Syntax and Control Structures  
-Week 2:* Python Data Structures / Introduction to Functions and Modules   
-Week 3:* Introduction to Pygame and 2D Graphics  
-Week 4:* Game Logic and User Interaction  
-Week 5:* Sprites and Sound / Creating Levels and Scoring  
-Week 6:* Debugging and Finalizing the Game  
+Week 1: Introduction to Python and Set Up and Basic Python Syntax and Control Structures  
+Week 2: Python Data Structures / Introduction to Functions and Modules   
+Week 3: Introduction to Pygame and 2D Graphics  
+Week 4: Game Logic and User Interaction  
+Week 5: Sprites and Sound / Creating Levels and Scoring  
+Week 6: Debugging and Finalizing the Game  
+
+## Course Title: Introduction to Robotics: Building a Line-Following Robot
+
+Course Description:
+This beginner-level course provides a hands-on introduction to robotics, focusing on the construction and programming of a simple line-following robot using Arduino, servos, and solderless breadboards. By the end of the course, students will have a foundational understanding of robotics principles and the experience of bringing a functional robot to life.
+
+Course Objectives:
+Understand fundamental concepts and components of robotics.
+Learn how to assemble circuits on a breadboard.
+Gain hands-on experience with Arduino and servo control.
+Learn basic programming techniques for robotic control.
+Apply learned knowledge to build a line-following robot.
+
+Hardware/Software Required:
+Arduino UNO or similar (provided)
+Servos (provided)
+Solderless breadboards (provided)
+Arduino IDE Available for Mac OS, Windows, and Linux
+
+Course Schedule:
+
+Week 1: Introduction to Arduino and the Arduino IDE
+Week 2: Understanding Servo Motors / Sensor Integration
+Week 3: Building the Line-Following Robot - Part 1
+Week 4: Building the Line-Following Robot - Part 2
+Week 5: Finalizing and Troubleshooting the Robot
