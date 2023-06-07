@@ -12,7 +12,7 @@ It is of the utmost importance that users obey the mandatory [Personal Protectiv
 Every MakerSpace user (defined as anyone who touches any tool or piece of equipment) must complete the Basic Training. This includes signing the Waiver Form (hard copies available from any Fab Tech), reading & signing any and all documents sent as part of the sign up process.   Completion of Basic Training allows entry and access to hand tools in the MakerSpace.
 
 ## 3D Printer Training
-Complete the [3d Printing Crash Course](https://www.youtube.com/watch?v=OomRF6pKh2k) and the [Octoprint demo video] (https://www.youtube.com/watch?v=squjM1Lvf0k) and login to [i3-pla.sbahckerspace.com](i3-pla.sbahckerspace.com) or [i3-petg.sbhackerspace.com](i3-petg.sbhackerspace.com) to use the 3d printers
+Complete the [3d Printing Crash Course](https://www.youtube.com/watch?v=OomRF6pKh2k) and the [Octoprint demo video](https://www.youtube.com/watch?v=squjM1Lvf0k) and login to [i3-pla.sbahckerspace.com](i3-pla.sbahckerspace.com) or [i3-petg.sbhackerspace.com](i3-petg.sbhackerspace.com) to use the 3d printers
 
 
 ## Laser Cutter Training
