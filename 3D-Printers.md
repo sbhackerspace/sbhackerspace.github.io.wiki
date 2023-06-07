@@ -1,12 +1,13 @@
 # 3D Printers
 
 The Hackerspace has several 3D printers:
-* Mendel Max 2 - unknown operational state
-* Ultimaker 2 - Up and running
+
+* Prusa i3 setup for printing PLA
+* Prusa i3 setup for printing PETG 
 * Peopoly Moai - Up and running
 
-## Ultimaker 2
-The Ultimaker 2 uses 1.75mm filament. It can be accessed at ultimaker.internal.sbhackerspace.com and runs octoprint to handle slicing and printing. Octoprint requires a log in using your SBHX credentials. 
+## Prusa I3
+The I3 printers can be accessed at [i3-petg.sbhackerspace.com](i3-petg.sbhackerspace.com) and [i3-pla.sbhackerspace.com](i3-pla.sbhackerspace.com) The printers run octoprint to handle slicing and printing. Octoprint requires a log in using your SBHX credentials. 
 
 ## Peopoly Moai
 The Peopoly Moai is an SLA printer and uses a UV cure resin to print. Please send any files for printing to info@sbhackerspace.com and they will be printed on Saturdays. 
